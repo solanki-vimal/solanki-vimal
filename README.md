@@ -38,7 +38,7 @@ I have completed the **UI/UX prototype** for my major project **AssignHub** and 
 - **Frontend:** HTML5, JavaScript, Tailwind CSS  
 - **Database:** PostgreSQL / SQLite (Django ORM)
 
-🔗 Repository: https://github.com/solanki-vimal/AssignHub
+🔗 Repository: https://github.com/solanki-vimal/AssignHub-Prototype
 
 ---
 
